@@ -93,7 +93,7 @@ const styles = StyleSheet.create({
   },
   headerTitle: {
     fontSize: 20,
-    fontWeight: "900",
+     fontFamily:"RubikSemiBold",
     color: "#24304F",
 
   },
@@ -109,10 +109,11 @@ const styles = StyleSheet.create({
   smallText: {
     fontSize: 12,
     color: "#2D3E50",
+    fontFamily:"RubikMedium",
   },
   nameText: {
     fontSize: 18,
-    fontWeight: "700",
+    fontFamily:"RubikMedium",
     color: "#2D3E50",
   },
   descText: {
@@ -125,7 +126,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     right: 15,
     top: 15,
-    fontWeight: "700",
+    fontFamily:"RubikMedium",
     color: "#2D3E50",
   },
 Cardcontainer:{
@@ -156,7 +157,7 @@ Cardcontainer:{
   cardLabel: {
     textAlign: "center",
     fontSize: 15,
-    fontWeight: "700",
+    fontFamily:"RubikSemiBold",
     paddingVertical: 12,
     color: "#000",
   },

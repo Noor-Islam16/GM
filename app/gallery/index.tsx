@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
   },
   headerTitle: {
     fontSize: 22,
-    fontWeight: "900",
+    fontFamily:"RubikSemiBold",
     color: "#24304F",
   },
 
@@ -126,11 +126,11 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     fontSize: 18,
-    fontWeight: "700",
+    fontFamily:"RubikBold",
   },
   viewAll: {
     fontSize: 14,
-    fontWeight: "600",
+    fontFamily:"RubikBold",
   },
   sectionDesc: {
     fontSize: 13,

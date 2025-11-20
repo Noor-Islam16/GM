@@ -2,7 +2,7 @@ import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import 'react-native-reanimated';
-
+import { useFonts } from "expo-font";
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export const unstable_settings = {
@@ -11,12 +11,18 @@ export const unstable_settings = {
 
 export default function RootLayout() {
   const colorScheme = useColorScheme();
+  const [loaded] = useFonts({
+    RubikExtraBold: require('../assets/fonts/Rubik-ExtraBold.ttf'),
+    RubikBold: require('../assets/fonts/Rubik-Bold.ttf'),
+    RubikSemiBold: require('../assets/fonts/Rubik-SemiBold.ttf'),
+    RubikMedium: require('../assets/fonts/Rubik-Medium.ttf'),
+ });
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="index" options={{ headerShown: false }} />
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        {/* <Stack.Screen name="(tabs)" options={{ headerShown: false }} /> */}
         <Stack.Screen name="auth/login" options={{ headerShown: false }} />
         <Stack.Screen name="home" options={{ headerShown: false }} />
          <Stack.Screen name="auth/register" options={{ headerShown: false }} />

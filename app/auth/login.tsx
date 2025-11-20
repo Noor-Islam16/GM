@@ -113,7 +113,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 30,
-    fontWeight: "700",
+    fontFamily:"RubikBold",
     color: "#2D3E50",
     marginBottom: 50,
     textAlign: "center",
@@ -122,6 +122,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     color: "#2D3E50",
     marginBottom: 20,
+    fontFamily:"RubikBold",
   },
 
   /* React Native Paper Inputs */
@@ -146,7 +147,7 @@ const styles = StyleSheet.create({
   loginText: {
     color: "#fff",
     fontSize: 16,
-    fontWeight: "600",
+    fontFamily:"RubikExtraBold",
   },
   orText: {
     textAlign: "center",
@@ -167,9 +168,10 @@ const styles = StyleSheet.create({
   bottomText: {
     textAlign: "center",
     color: "#000",
+    fontFamily:"RubikSemiBold",
   },
   linkText: {
     color: "#2D3E50",
-    fontWeight: "600",
+    fontFamily:"RubikSemiBold",
   },
 });

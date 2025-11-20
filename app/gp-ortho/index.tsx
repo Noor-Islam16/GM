@@ -86,7 +86,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 28,
-    fontWeight: "900",
+    fontFamily:"RubikExtraBold",
     color: "#24304F",
     marginBottom: 20,
   },
@@ -97,11 +97,11 @@ const styles = StyleSheet.create({
   },
   subtitle: {
     fontSize: 18,
-    fontWeight: "700",
+    fontFamily:"RubikBold",
   },
   viewAll: {
     fontSize: 13,
-    fontWeight: "600",
+    fontFamily:"RubikSemiBold",
   },
   card: {
     borderRadius: 15,
@@ -121,12 +121,13 @@ const styles = StyleSheet.create({
   },
   cardTitle: {
     fontSize: 16,
-    fontWeight: "700",
+    fontFamily:"RubikMedium",
     color: "#fff",
     marginBottom: 5,
   },
   cardDesc: {
     color: "#fff",
     fontSize: 12,
+    fontFamily:"RubikMedium",
   },
 });

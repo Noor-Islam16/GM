@@ -22,6 +22,10 @@ export default function RegisterScreen() {
 
   return (
     <ScrollView contentContainerStyle={styles.container}>
+       <TouchableOpacity style={styles.backButton} onPress={() => router.back()}>
+              <Ionicons name="arrow-back" size={24} color="#2D3E50" />
+            </TouchableOpacity>
+      
       {/* Heading */}
       <Text style={styles.title}>Register Now</Text>
       <Text style={styles.subtitle}>Welcome!!</Text>
@@ -111,9 +115,13 @@ const styles = StyleSheet.create({
     backgroundColor: "#fff",
     justifyContent: "center",
   },
+  backButton: {
+    // marginTop: 40,
+    marginBottom: 20,
+  },
   title: {
     fontSize: 30,
-    fontWeight: "700",
+    fontFamily:"RubikBold",
     color: "#2D3E50",
     marginBottom: 50,
     textAlign: "center",
@@ -121,6 +129,7 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: 18,
     color: "#2D3E50",
+     fontFamily:"RubikBold",
     marginBottom: 20,
   },
 
@@ -138,6 +147,7 @@ const styles = StyleSheet.create({
   termsText: {
     color: "#000",
     marginLeft: 8,
+     fontFamily:"RubikSemiBold",
   },
   linkText: {
     color: "#2D3E50",
@@ -154,10 +164,11 @@ const styles = StyleSheet.create({
   signUpText: {
     color: "#fff",
     fontSize: 16,
-    fontWeight: "600",
+     fontFamily:"RubikExtraBold",
   },
   bottomText: {
     textAlign: "center",
     color: "#000",
+     fontFamily:"RubikSemiBold",
   },
 });

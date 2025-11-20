@@ -40,7 +40,7 @@ const styles = StyleSheet.create({
   },
   headerTitle: {
     fontSize: 22,
-    fontWeight: "900",
+    fontFamily:"RubikSemiBold",
     color: "#24304F",
   },
 });
